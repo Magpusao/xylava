@@ -1,0 +1,112 @@
+[
+  {
+    "code": "root_rot",
+    "name": "Root Rot",
+    "category": "fungal_oomycete",
+    "severity": "high",
+    "aliases": ["root rot", "pythium", "phytophthora", "crown rot", "stem rot"],
+    "symptoms": [
+      "Yellowing, wilting leaves even when the soil is wet",
+      "Mushy, dark brown or black roots with a foul odor",
+      "Soft, darkened base of the stem near the soil line"
+    ],
+    "how_to_save": {
+      "immediate_action": "Remove the plant from its pot, gently wash away wet soil, and trim all mushy black/brown roots with sterilized shears.",
+      "organic_treatment": "Dust trimmed healthy roots with ground cinnamon or apply a beneficial Trichoderma / Bacillus biofungicide drench after repotting into fresh, sterile, fast-draining soil.",
+      "chemical_treatment": "If infection is severe, treat according to label directions with a copper-based or mefenoxam/fosetyl-Al ornamental fungicide and discard old soil."
+    },
+    "prevention": [
+      "Always use pots with open drainage holes and empty drip trays after 15 minutes.",
+      "Wait until the top 1-2 inches of soil dry out before watering again.",
+      "Use chunky, aerated potting mixes suited to the species."
+    ]
+  },
+  {
+    "code": "powdery_mildew",
+    "name": "Powdery Mildew",
+    "category": "fungal",
+    "severity": "medium",
+    "aliases": ["powdery mildew", "oidium", "erysiphales", "white powder"],
+    "symptoms": [
+      "White or light-gray powdery patches on upper and lower leaf surfaces",
+      "Curling, distorted, or yellowing new foliage",
+      "Stunted shoot growth on heavily coated leaves"
+    ],
+    "how_to_save": {
+      "immediate_action": "Isolate the plant from neighboring plants, gently wipe visible spores with a damp cloth, and prune heavily infected leaves.",
+      "organic_treatment": "Spray foliage thoroughly every 7 days with a potassium bicarbonate solution, diluted neem oil, or a 1:9 milk-to-water spray in indirect light.",
+      "chemical_treatment": "Apply a labeled sulfur or myclobutanil houseplant fungicide if organic sprays do not halt spread after two applications."
+    },
+    "prevention": [
+      "Increase air circulation around crowded foliage using a gentle oscillating fan.",
+      "Avoid misting leaves late in the evening and water at the soil line.",
+      "Give plants bright indirect light rather than damp, stagnant shade."
+    ]
+  },
+  {
+    "code": "spider_mites",
+    "name": "Spider Mites",
+    "category": "pest",
+    "severity": "medium",
+    "aliases": ["spider mites", "tetranychus", "two-spotted spider mite", "mites"],
+    "symptoms": [
+      "Fine silky webbing under leaves and along stem nodes",
+      "Tiny yellow or pale stippling dots across leaf surfaces",
+      "Dull, bronzed, or dropping leaves in dry indoor conditions"
+    ],
+    "how_to_save": {
+      "immediate_action": "Isolate the plant immediately and rinse both sides of every leaf with a lukewarm shower spray to knock off mites and webbing.",
+      "organic_treatment": "Wipe or spray all leaf undersides every 5-7 days for 3 weeks with insecticidal soap or cold-pressed neem oil.",
+      "chemical_treatment": "For persistent infestations, use an indoor-safe horticultural oil or spinosad/abamectin miticide per label instructions."
+    },
+    "prevention": [
+      "Keep indoor humidity above 45%, as spider mites thrive in hot, dry air.",
+      "Wipe dust off leaves monthly and inspect leaf undersides whenever watering.",
+      "Quarantine newly purchased plants for 2 weeks before placing them near your collection."
+    ]
+  },
+  {
+    "code": "leaf_spot",
+    "name": "Leaf Spot",
+    "category": "fungal_bacterial",
+    "severity": "medium",
+    "aliases": ["leaf spot", "alternaria", "cercospora", "septoria", "anthracnose", "bacterial leaf spot"],
+    "symptoms": [
+      "Circular brown, black, or tan lesions on leaves",
+      "Yellow halos surrounding dark necrotic spots",
+      "Lesions merging into larger dead patches that cause premature leaf drop"
+    ],
+    "how_to_save": {
+      "immediate_action": "Trim off spotted leaves using alcohol-wiped scissors and clear away any fallen leaf debris from the pot surface.",
+      "organic_treatment": "Stop overhead watering and misting; apply a copper soap or neem oil foliar spray every 7-10 days to protect new growth.",
+      "chemical_treatment": "Use a broad-spectrum copper octanoate or chlorothalonil ornamental spray if spots continue appearing on new leaves."
+    },
+    "prevention": [
+      "Water directly at the soil surface so foliage stays dry.",
+      "Ensure good spacing and airflow between houseplants.",
+      "Disinfect pruning shears between plants with 70% isopropyl alcohol."
+    ]
+  },
+  {
+    "code": "healthy",
+    "name": "Healthy",
+    "category": "healthy",
+    "severity": "none",
+    "aliases": ["healthy", "no disease", "normal"],
+    "symptoms": [
+      "Firm, upright foliage with even species-typical color",
+      "No active lesions, webbing, sticky residue, or fungal coating",
+      "Steady new root and shoot growth"
+    ],
+    "how_to_save": {
+      "immediate_action": "No emergency intervention needed; continue your current care routine.",
+      "organic_treatment": "Wipe leaves occasionally with a damp microfiber cloth to maximize light absorption.",
+      "chemical_treatment": "None required."
+    },
+    "prevention": [
+      "Maintain a consistent watering and light schedule tailored to the species.",
+      "Inspect new growth and leaf undersides during routine watering.",
+      "Feed lightly with balanced houseplant fertilizer during spring and summer."
+    ]
+  }
+]

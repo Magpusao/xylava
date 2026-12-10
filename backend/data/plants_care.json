@@ -1,0 +1,182 @@
+[
+  {
+    "id": "monstera-deliciosa",
+    "scientific_name": "Monstera deliciosa",
+    "synonyms": ["Philodendron pertusum"],
+    "common_names": ["Swiss Cheese Plant", "Monstera", "Split-Leaf Philodendron"],
+    "family": "Araceae",
+    "watering": {
+      "frequency": "Every 7 days",
+      "interval_days": 7,
+      "instructions": "Water thoroughly when the top 2 inches of soil feel dry. Empty the saucer so roots do not sit in standing water."
+    },
+    "sunlight": {
+      "level": "Bright indirect light",
+      "details": "Thrives near an east- or south-facing window filtered through a sheer curtain. Avoid harsh direct midday sun."
+    },
+    "soil_mix": "Chunky, well-draining aroid mix (60% indoor potting mix, 25% orchid bark, 15% perlite).",
+    "humidity": "50-70%",
+    "temperature_c": "18-29",
+    "toxicity": {
+      "pets": "Toxic to cats and dogs (calcium oxalate crystals)",
+      "humans": "Mildly toxic if ingested"
+    },
+    "common_issues": [
+      {
+        "symptom": "Yellowing lower leaves with soggy soil",
+        "likely_cause": "Overwatering or poor drainage leading to root stress",
+        "fix": "Allow the top half of the pot to dry out, inspect roots for rot, and ensure drainage holes are clear."
+      },
+      {
+        "symptom": "Brown crispy leaf edges",
+        "likely_cause": "Low humidity or underwatering",
+        "fix": "Increase ambient humidity with a humidifier or pebble tray and keep a steady watering schedule."
+      },
+      {
+        "symptom": "Small leaves without fenestrations",
+        "likely_cause": "Insufficient light",
+        "fix": "Move closer to a bright window with indirect sunlight."
+      }
+    ]
+  },
+  {
+    "id": "epipremnum-aureum",
+    "scientific_name": "Epipremnum aureum",
+    "synonyms": ["Scindapsus aureus", "Pothos aureus"],
+    "common_names": ["Golden Pothos", "Devil's Ivy", "Pothos"],
+    "family": "Araceae",
+    "watering": {
+      "frequency": "Every 7-10 days",
+      "interval_days": 8,
+      "instructions": "Water when the top 1-2 inches of soil are dry or leaves start to droop slightly."
+    },
+    "sunlight": {
+      "level": "Low to bright indirect light",
+      "details": "Tolerates low light, though brighter indirect light preserves golden leaf variegation."
+    },
+    "soil_mix": "Standard aerated indoor potting mix with 20% perlite.",
+    "humidity": "40-60%",
+    "temperature_c": "16-29",
+    "toxicity": {
+      "pets": "Toxic to cats and dogs (calcium oxalate crystals)",
+      "humans": "Mildly toxic if ingested"
+    },
+    "common_issues": [
+      {
+        "symptom": "Yellowing leaves and mushy stems",
+        "likely_cause": "Overwatering",
+        "fix": "Cut back watering frequency and repot into drier, better-draining soil if stems are soft."
+      },
+      {
+        "symptom": "Loss of variegation (all-green new leaves)",
+        "likely_cause": "Too little light",
+        "fix": "Relocate to a brighter spot with indirect light."
+      }
+    ]
+  },
+  {
+    "id": "sansevieria-trifasciata",
+    "scientific_name": "Sansevieria trifasciata",
+    "synonyms": ["Dracaena trifasciata"],
+    "common_names": ["Snake Plant", "Mother-in-Law's Tongue", "Viper's Bowstring Hemp"],
+    "family": "Asparagaceae",
+    "watering": {
+      "frequency": "Every 14 days",
+      "interval_days": 14,
+      "instructions": "Allow the soil to dry out completely between waterings. Water sparingly in winter."
+    },
+    "sunlight": {
+      "level": "Low to bright indirect light",
+      "details": "Adapts to low-light corners and bright filtered rooms; handles gentle morning sun."
+    },
+    "soil_mix": "Fast-draining cactus or succulent mix amended with coarse sand or pumice.",
+    "humidity": "30-50%",
+    "temperature_c": "15-29",
+    "toxicity": {
+      "pets": "Mildly toxic to cats and dogs (saponins)",
+      "humans": "Mildly toxic if ingested"
+    },
+    "common_issues": [
+      {
+        "symptom": "Soft, collapsing leaves at the soil line",
+        "likely_cause": "Root or crown rot from excess moisture",
+        "fix": "Stop watering immediately, unpot, trim away mushy roots/leaves, and repot in dry succulent mix."
+      },
+      {
+        "symptom": "Wrinkled or curling leaves",
+        "likely_cause": "Prolonged underwatering",
+        "fix": "Give a deep soak until water runs out the drainage hole, then let dry completely again."
+      }
+    ]
+  },
+  {
+    "id": "ficus-lyrata",
+    "scientific_name": "Ficus lyrata",
+    "synonyms": [],
+    "common_names": ["Fiddle-Leaf Fig", "Banjo Fig"],
+    "family": "Moraceae",
+    "watering": {
+      "frequency": "Every 7 days",
+      "interval_days": 7,
+      "instructions": "Water evenly when the top 2 inches of soil are dry. Keep on a consistent schedule and avoid cold drafts."
+    },
+    "sunlight": {
+      "level": "Bright indirect light",
+      "details": "Needs strong, consistent filtered light for 6+ hours daily. Rotate the pot every few weeks for even growth."
+    },
+    "soil_mix": "Well-draining indoor tree mix (peat/coco coir with perlite and pine bark).",
+    "humidity": "45-65%",
+    "temperature_c": "18-26",
+    "toxicity": {
+      "pets": "Mildly toxic to cats and dogs (milky sap irritates mouth/stomach)",
+      "humans": "Sap can irritate sensitive skin"
+    },
+    "common_issues": [
+      {
+        "symptom": "Dark brown spots spreading from leaf margins",
+        "likely_cause": "Overwatering or root rot",
+        "fix": "Check root health, improve pot drainage, and let top 2-3 inches dry before watering again."
+      },
+      {
+        "symptom": "Sudden leaf drop after moving",
+        "likely_cause": "Environmental shock or cold drafts",
+        "fix": "Keep in a stable bright spot away from AC vents and exterior doors."
+      }
+    ]
+  },
+  {
+    "id": "spathiphyllum-wallisii",
+    "scientific_name": "Spathiphyllum wallisii",
+    "synonyms": [],
+    "common_names": ["Peace Lily", "White Sails", "Spathe Flower"],
+    "family": "Araceae",
+    "watering": {
+      "frequency": "Every 5 days",
+      "interval_days": 5,
+      "instructions": "Keep soil lightly moist but never waterlogged. Dramatic drooping usually signals it is ready for water."
+    },
+    "sunlight": {
+      "level": "Medium to bright indirect light",
+      "details": "Tolerates shade well, though bright indirect light encourages white spathe blooms."
+    },
+    "soil_mix": "Moisture-retentive yet airy potting mix (potting soil with 15-20% perlite).",
+    "humidity": "50-70%",
+    "temperature_c": "18-27",
+    "toxicity": {
+      "pets": "Toxic to cats and dogs (calcium oxalate crystals)",
+      "humans": "Mildly toxic if ingested"
+    },
+    "common_issues": [
+      {
+        "symptom": "Brown leaf tips",
+        "likely_cause": "Tap water minerals (fluoride/chlorine) or dry air",
+        "fix": "Water with filtered or rainwater and boost local humidity."
+      },
+      {
+        "symptom": "Green blooms or no flowers",
+        "likely_cause": "Low light or spent blooms",
+        "fix": "Move to brighter indirect light and trim old spathes near the base."
+      }
+    ]
+  }
+]
